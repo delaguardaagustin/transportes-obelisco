@@ -18,6 +18,7 @@
   function wa(text) { return LLAMADA ? ('tel:+' + C.tel) : ('https://wa.me/' + C.wa + '?text=' + encodeURIComponent(text)); }
 
   var root = document.createElement('div');
+  root.setAttribute('data-clarity-mask', 'true');
   root.className = 'asis';
   root.hidden = true;
   root.setAttribute('role', 'dialog');
